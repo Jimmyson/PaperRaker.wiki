@@ -1,4 +1,3 @@
-# Model Objects
 PaperRaker links information together using a Object Relationship Model. Below, this page details what each entity will store as part of the object.
 
 ## Key
@@ -44,6 +43,7 @@ A place whom hosts an entity.
 - City
 - Country __[!]__
 - Institution Alias __[-<]__
+- Faculty __[-<]__
 - URL __[-<]__
 
 ## Contributor
@@ -76,6 +76,12 @@ An entity whom prints and releases the work to the public
 - Date End
 - Contributor __[-<]__
 - Paper __[-<]__
+
+## Faculty
+- Name __[!]__
+- Institution __[--]__
+- Date Opened
+- Date Closed
 
 # Types
 These classify what format the entity is

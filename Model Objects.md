@@ -1,15 +1,21 @@
+# Model Objects
+
 PaperRaker links information together using a Object Relationship Model. Below, this page details what each entity will store as part of the object.
 
 ## Key
+
 - __[!]__ Required
 - __[*]__ Default
 - __[--]__ One-to-One
 - __[-<]__ One-to-Many
 - __[><]__ Many-to-Many
 
-# Core Model
-## Paper
+## Core Model
+
+### Paper
+
 A publicated entity that holds the information of a subject matter.
+
 - Title __[!]__
 - Subtitle
 - Release Date
@@ -27,8 +33,10 @@ A publicated entity that holds the information of a subject matter.
 - Peer Review
 - Tags
 
-## Author
+### Author
+
 A person whom has an input into the creation of a unit of work.
+
 - Prefix
 - First Name __[!]__
 - Middle Name
@@ -37,8 +45,10 @@ A person whom has an input into the creation of a unit of work.
 - Author Alias __[-<]__
 - ORCID __[-<]__
 
-## Institution
+### Institution
+
 A place whom hosts an entity.
+
 - Name __[!]__
 - City
 - Country __[!]__
@@ -46,29 +56,37 @@ A place whom hosts an entity.
 - Faculty __[-<]__
 - URL __[-<]__
 
-## Contributor
+### Contributor
+
 Links an authoring entity to a unit of work, and describes their contributing work to the publishing of the work
+
 - Author __[!] [--]__
 - Institution __[--]__
 - Role __[!]__
 
-# Extra Entities
+## Extra Entities
+
 These objects are not considered to the the primary portion of the PaperRaker platform, but may complement the dataset.
 
-## Work
+### Work
+
 An individual piece of work that can be published in multiple papers
+
 - Title __[!]__
-- Contributor __[!] [--]__
+- Author __[!] [--]__
 - Paper __[!] [-<]__
 
-## Publisher
+### Publisher
+
 An entity whom prints and releases the work to the public
+
 - Name __[!]__
 - City
 - Country
 - URL __[-<]__
 
-## Conference
+### Conference
+
 - Name __[!]__
 - Venue
 - Country __[!]__
@@ -77,17 +95,25 @@ An entity whom prints and releases the work to the public
 - Contributor __[-<]__
 - Paper __[-<]__
 
-## Faculty
+### Faculty
+
 - Name __[!]__
 - Institution __[--]__
 - Date Opened
 - Date Closed
 
-# Types
+### URL
+
+- URI Address __[!]__
+
+## Types
+
 These classify what format the entity is
 
-## Publication Type
+### Publication Type
+
 Classifies the work type
+
 - Unknown __[*]__
 - Article
 - Book
@@ -105,8 +131,10 @@ Classifies the work type
 - Monograph
 - Other
 
-## Release Set Type
+### Release Set Type
+
 Classifies the set type of the collection of works
+
 - Unknown __[*]__
 - Book
 - Book Set
@@ -122,13 +150,17 @@ Classifies the set type of the collection of works
 - Proceddings
 - Other
 
-## Release Medium Type
+### Release Medium Type
+
 The medium of which the content is published on
+
 - Print __[*]__
 - Online
 
-## Author Type
+### Author Type
+
 Types of contributions roles to a unit of work
+
 - Author __[*]__
 - Editor
 - Chair

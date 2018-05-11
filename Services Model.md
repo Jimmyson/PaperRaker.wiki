@@ -15,7 +15,6 @@ This would allow a model where some users could utilised a free and stripped dow
 ### API Scrapper
 
 - Multifacade Query Builder
-
 - Routine Polling
 - Input Processing
 

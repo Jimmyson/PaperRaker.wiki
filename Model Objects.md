@@ -29,6 +29,7 @@ A publicated entity that holds the information of a subject matter.
 - Abstract
 - Contributor __[!] [-<]__
 - Publisher __[--]__
+- Paper Alias __[-<]__
 - Page Count
 - Peer Review
 - Tags
@@ -53,7 +54,9 @@ A place whom hosts an entity.
 - City
 - Country __[!]__
 - Institution Alias __[-<]__
-- Faculty __[-<]__
+- Grid __[-<]__
+- ISNI __[-<]__
+- Funder __[-<]__
 - URL __[-<]__
 
 ### Contributor
@@ -61,8 +64,15 @@ A place whom hosts an entity.
 Links an authoring entity to a unit of work, and describes their contributing work to the publishing of the work
 
 - Author __[!] [--]__
-- Institution __[--]__
+- Affiliation __[-<]__
 - Role __[!]__
+
+### Affiliation
+
+- Contributor __[!] [--]__
+- Institution __[!] [--]__
+- Faculty __[--]__
+- Primary
 
 ## Extra Entities
 
@@ -95,12 +105,20 @@ An entity whom prints and releases the work to the public
 - Contributor __[-<]__
 - Paper __[-<]__
 
-### Faculty
+### Area
 
 - Name __[!]__
-- Institution __[--]__
-- Date Opened
-- Date Closed
+- Type __[--]__
+- Area Alias __[-<]__
+
+### Place
+
+- Name __[!]__
+- Area __[--]__
+- Address
+- Coordinates
+- Type
+- Place Alias __[-<]__
 
 ### URL
 
@@ -133,6 +151,7 @@ Classifies the work type
 
 ### Release Set Type
 
+Combined with Publication Type (May be assigned to Paper-Paper relationship)
 Classifies the set type of the collection of works
 
 - Unknown __[*]__
@@ -150,14 +169,15 @@ Classifies the set type of the collection of works
 - Proceddings
 - Other
 
-### Release Medium Type
+### Release Type
 
 The medium of which the content is published on
 
-- Print __[*]__
+- Unknown __[*]__
+- Print
 - Online
 
-### Author Type
+### Contributor Type
 
 Types of contributions roles to a unit of work
 
@@ -165,3 +185,26 @@ Types of contributions roles to a unit of work
 - Editor
 - Chair
 - Translator
+
+### Institution Type
+
+- Unknown __[*]__
+- Education
+- Government
+- Medical
+- Facility
+- Other
+- Non-Profit
+- Archive
+
+## Funding
+
+### Funder
+- DOI
+- Name
+- Institution __[--]__
+
+### Funded Paper
+- Funder __[--]__
+- Paper __[--]__
+- Fund ID

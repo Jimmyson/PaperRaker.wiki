@@ -12,6 +12,8 @@ PaperRaker links information together using a Object Relationship Model. Below, 
 
 ## Core Model
 
+[![Core Schema](https://github.com/Jimmyson/PaperRaker/blob/doc-files/images/Core.svg)](https://github.com/Jimmyson/PaperRaker/blob/doc-files/images/Core.svg)
+
 ### Paper
 
 A publicated entity that holds the information of a subject matter.
@@ -31,6 +33,7 @@ A publicated entity that holds the information of a subject matter.
 - Publisher __[--]__
 - Page Count
 - Peer Review
+- Licence
 - Tags
 
 ### Author

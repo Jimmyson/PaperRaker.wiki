@@ -4,6 +4,8 @@ Outside of the immediate Database Cardiality, entities can have optional relatio
 
 Below is documentation planned for the relationships between the entities.
 
+[![Relationships Schema](https://github.com/Jimmyson/PaperRaker/blob/doc-files/images/Relationship.svg)](https://github.com/Jimmyson/PaperRaker/blob/doc-files/images/Relationship.svg)
+
 ## Relationship Table
 
 |           |Work   |Author     |Instituton |Publisher  |Area   |Place  |Paper  |URL    |
